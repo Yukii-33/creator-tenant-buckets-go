@@ -1,0 +1,19 @@
+# creator-tenant-buckets-go
+
+> Go service that couples per-creator storage buckets with credential lifecycle.
+
+## What this repository proves
+
+User outcome: A compact reference for keeping tenant storage and credential offboarding in one tested workflow.
+Use case: creator-tenant-lifecycle
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.bucket.create`
+
+Infrai capabilities used: storage.bucket.create, storage.bucket.delete, account.keys.create, account.keys.revoke
+Runnable entry points: `cmd/tenant-assets/main.go`
+Verification sources: `internal/tenant/lifecycle_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
